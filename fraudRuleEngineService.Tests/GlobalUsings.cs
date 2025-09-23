@@ -1,0 +1,11 @@
+global using Xunit;
+global using Moq;
+global using FluentAssertions;
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.Extensions.Logging;
+global using Microsoft.Extensions.Options;
+global using fraudRuleEngineService.Models;
+global using fraudRuleEngineService.DTOs;
+global using fraudRuleEngineService.Interfaces;
+global using fraudRuleEngineService.Services;
+global using fraudRuleEngineService.Data;

@@ -1,0 +1,6 @@
+@fraudRuleEngineService_HostAddress = http://localhost:5096
+
+GET {{fraudRuleEngineService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
