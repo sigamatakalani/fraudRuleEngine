@@ -50,6 +50,7 @@ builder.Services.AddScoped<ITransactionService, TransactionService>();
 builder.Services.AddScoped<IFraudRuleEngine, FraudRuleEngine>();
 builder.Services.AddScoped<ITransactionHistoryService, TransactionHistoryService>();
 builder.Services.AddScoped<ISystemStatusService, SystemStatusService>();
+builder.Services.AddScoped<IFraudAnalyticsService, FraudAnalyticsService>();
 
 // Add FluentValidation
 builder.Services.AddFluentValidationAutoValidation();

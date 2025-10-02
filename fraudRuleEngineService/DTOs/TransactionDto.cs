@@ -70,4 +70,28 @@ namespace fraudRuleEngineService.DTOs
         public string? ReviewNotes { get; set; }
         public string? ReviewedBy { get; set; }
     }
+
+    public class FraudRuleViolationSummaryDto
+    {
+        public DateTime FromDate { get; set; }
+        public DateTime ToDate { get; set; }
+        public int TotalViolations { get; set; }
+        public List<RuleViolationSummaryDto> RuleViolations { get; set; } = new();
+        public Dictionary<string, int> ViolationsByRiskLevel { get; set; } = new();
+        public Dictionary<string, int> ViolationsByStatus { get; set; } = new();
+        public decimal TotalAmountInvolved { get; set; }
+        public int UniqueAccountsAffected { get; set; }
+    }
+
+    public class RuleViolationSummaryDto
+    {
+        public string RuleId { get; set; } = string.Empty;
+        public string RuleName { get; set; } = string.Empty;
+        public string RuleDescription { get; set; } = string.Empty;
+        public int ViolationCount { get; set; }
+        public string RiskLevel { get; set; } = string.Empty;
+        public decimal TotalAmountInvolved { get; set; }
+        public DateTime? LastViolationDate { get; set; }
+        public int UniqueAccountsAffected { get; set; }
+    }
 }
